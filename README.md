@@ -1,16 +1,74 @@
-# React + Vite
+# Background Changer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Tiny React + Tailwind tool that changes the page background color.
 
-Currently, two official plugins are available:
+Minimal React + Vite app (`bg-changer`): `src/App.jsx` keeps a single `bgclr` state (default `"grey"`) applied as the page background, with a centered "Bg Color Changer" heading and color controls. Styling uses Tailwind CSS v4 through the `@tailwindcss/vite` plugin. Useful as a small playground for React state updates and Tailwind classes.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- State-driven background color switching in `src/App.jsx`
+- Tailwind CSS v4 utility styling via `@tailwindcss/vite`
+- Vite HMR dev server and production build
+- ESLint flat config
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React
+- Vite
+- Tailwind CSS v4 (@tailwindcss/vite)
+- JavaScript
+- ESLint
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project Structure
+
+```text
+public/
+  vite.svg
+src/
+  assets/
+  App.css
+  App.jsx
+  index.css
+  main.jsx
+.gitignore
+README.md
+README.old.md
+eslint.config.js
+index.html
+package.json
+vite.config.js
+```
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js 18+ and npm
+
+### Installation
+
+```bash
+npm install
+```
+
+### Run
+
+```bash
+npm run dev      # Vite dev server
+npm run build    # production build to dist/
+npm run preview  # preview the build
+npm run lint
+```
+
+## Usage
+
+- Edit the color options/controls in `src/App.jsx` and related styles in `src/App.css` / `src/index.css`.
+
+## Notes
+
+- Small learning/demo project; the original README was the default Vite React template (preserved as `README.old.md`).
+
+## Links
+
+- **Repository:** [https://github.com/mrtopr/bg-changer](https://github.com/mrtopr/bg-changer.git)
+- **Category:** Tools & Scripts
